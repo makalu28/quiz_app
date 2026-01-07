@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Napredni Kviz | Projekt 3</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <div id="category-selection" class="quiz-card">
+            <h1>Kviz Znanja</h1>
+            <p>Odaberi kategoriju za početak:</p>
+            <div class="category-grid">
+                <button class="category-btn" onclick="selectCategory('opca')">🌍 Opća kultura</button>
+                <button class="category-btn" onclick="selectCategory('programiranje')">💻 Programiranje</button>
+            </div>
+        </div>
+
+        <div id="quiz-box" class="quiz-card hide">
+            <div id="timer-container" class="timer">
+                ⏳ Preostalo vrijeme: <span id="seconds">15</span>s
+            </div>
+            
+            <div id="question-container">
+                <p id="question-text">Pitanje se učitava...</p>
+                <div id="answer-buttons" class="answer-grid">
+                    </div>
+            </div>
+
+            <div id="controls">
+                <button id="next-btn" class="next-btn hide">Sljedeće pitanje</button>
+            </div>
+        </div>
+
+        <div id="result-box" class="quiz-card hide">
+            <h1>Kviz Završen!</h1>
+            <p id="final-score" class="score-display"></p>
+            <button onclick="location.reload()" class="restart-btn">Igraj ponovno</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
